@@ -25,7 +25,7 @@ app.include_router(router)
 @app.get("/")
 def root():
     return {
-        "message": "Welcome to the Sentiment Analysis API",
+        "message": "Medical Files Text Classification API",
         "docs": "/docs"
     }
 
