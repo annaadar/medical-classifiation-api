@@ -2,3 +2,7 @@
 /.venv
 alephbert_medical_model
 /.idea
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
